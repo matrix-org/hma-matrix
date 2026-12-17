@@ -1,4 +1,4 @@
-FROM ghcr.io/meta/threatexchange/hma:1.2.1
+FROM ghcr.io/meta/threatexchange/hma:1.2.3
 
 # Set HMA config by default
 ENV OMM_CONFIG=/matrix-config.py
